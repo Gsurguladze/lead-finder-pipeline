@@ -1,0 +1,19 @@
+{
+  "name": "lead-finder-pipeline",
+  "version": "1.0.0",
+  "description": "Finds local businesses with Google Places, audits their websites (PageSpeed, HTTPS, mobile, tap-to-call) and scores them into CSV and Google Sheets. Demo project on fictional sample data.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "lead-finder": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js find --industry \"HVAC contractor\" --metro \"Charlotte, NC\" --max 20 --dry-run",
+    "find": "node src/cli.js find"
+  },
+  "dependencies": {}
+}

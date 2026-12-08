@@ -1,0 +1,11 @@
+{
+  "_comment": "Trimmed PageSpeed Insights v5 response (only the fields the script reads).",
+  "id": "https://democomfort-hvac.test/",
+  "lighthouseResult": {
+    "requestedUrl": "https://democomfort-hvac.test/",
+    "categories": { "performance": { "id": "performance", "score": 0.31 } },
+    "audits": {
+      "largest-contentful-paint": { "id": "largest-contentful-paint", "numericValue": 7412.6, "displayValue": "7.4 s" }
+    }
+  }
+}

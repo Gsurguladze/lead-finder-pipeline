@@ -1,0 +1,100 @@
+{
+  "_comment": "FICTIONAL example data shaped exactly like a Places API (New) searchText response. Used by --dry-run and tests. No real businesses.",
+  "pages": [
+    {
+      "places": [
+        {
+          "id": "ChIJdemo0000000000000001",
+          "displayName": { "text": "Demo Comfort Heating & Air", "languageCode": "en" },
+          "formattedAddress": "101 Example Rd, Charlotte, NC 28202, USA",
+          "websiteUri": "http://democomfort-hvac.test/?utm_source=gmb&utm_medium=organic",
+          "nationalPhoneNumber": "(704) 555-0101",
+          "rating": 4.8,
+          "userRatingCount": 132,
+          "businessStatus": "OPERATIONAL",
+          "primaryType": "hvac_contractor"
+        },
+        {
+          "id": "ChIJdemo0000000000000002",
+          "displayName": { "text": "Brightline Mechanical", "languageCode": "en" },
+          "formattedAddress": "202 Sample Ave, Matthews, NC 28105, USA",
+          "websiteUri": "https://brightline-mech.test/",
+          "nationalPhoneNumber": "(704) 555-0102",
+          "rating": 4.6,
+          "userRatingCount": 210,
+          "businessStatus": "OPERATIONAL",
+          "primaryType": "hvac_contractor"
+        },
+        {
+          "id": "ChIJdemo0000000000000003",
+          "displayName": { "text": "Carolina Duct Pros", "languageCode": "en" },
+          "formattedAddress": "303 Mock St, Charlotte, NC 28203, USA",
+          "websiteUri": "https://carolinaductpros.test/",
+          "nationalPhoneNumber": "(704) 555-0103",
+          "rating": 4.2,
+          "userRatingCount": 38,
+          "businessStatus": "OPERATIONAL",
+          "primaryType": "hvac_contractor"
+        },
+        {
+          "id": "ChIJdemo0000000000000004",
+          "displayName": { "text": "Old Town Furnace Co", "languageCode": "en" },
+          "formattedAddress": "404 Placeholder Ln, Charlotte, NC 28204, USA",
+          "nationalPhoneNumber": "(704) 555-0104",
+          "rating": 4.7,
+          "userRatingCount": 61,
+          "businessStatus": "OPERATIONAL",
+          "primaryType": "hvac_contractor"
+        },
+        {
+          "id": "ChIJdemo0000000000000005",
+          "displayName": { "text": "Queen City Air", "languageCode": "en" },
+          "formattedAddress": "505 Fixture Blvd, Charlotte, NC 28205, USA",
+          "websiteUri": "https://www.facebook.com/queencityair.demo",
+          "nationalPhoneNumber": "(704) 555-0105",
+          "rating": 4.9,
+          "userRatingCount": 22,
+          "businessStatus": "OPERATIONAL",
+          "primaryType": "hvac_contractor"
+        }
+      ],
+      "nextPageToken": "page1"
+    },
+    {
+      "places": [
+        {
+          "id": "ChIJdemo0000000000000006",
+          "displayName": { "text": "Closed Cooling LLC", "languageCode": "en" },
+          "formattedAddress": "606 Test Way, Charlotte, NC 28206, USA",
+          "websiteUri": "https://closedcooling.test/",
+          "rating": 3.9,
+          "userRatingCount": 12,
+          "businessStatus": "CLOSED_PERMANENTLY",
+          "primaryType": "hvac_contractor"
+        },
+        {
+          "id": "ChIJdemo0000000000000007",
+          "displayName": { "text": "Summit Air Solutions", "languageCode": "en" },
+          "formattedAddress": "707 Demo Pkwy, Huntersville, NC 28078, USA",
+          "websiteUri": "https://summitair.test/",
+          "nationalPhoneNumber": "(704) 555-0107",
+          "rating": 3.1,
+          "userRatingCount": 4,
+          "businessStatus": "OPERATIONAL",
+          "primaryType": "hvac_contractor"
+        },
+        {
+          "id": "ChIJdemo0000000000000008",
+          "displayName": { "text": "Deadlink Heating", "languageCode": "en" },
+          "formattedAddress": "808 Nowhere Ct, Charlotte, NC 28208, USA",
+          "websiteUri": "https://deadlink-heating.test/",
+          "nationalPhoneNumber": "(704) 555-0108",
+          "rating": 4.4,
+          "userRatingCount": 57,
+          "businessStatus": "OPERATIONAL",
+          "primaryType": "hvac_contractor"
+        }
+      ]
+    }
+  ]
+}

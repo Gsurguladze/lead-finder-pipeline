@@ -1,0 +1,5 @@
+.env
+*.key.json
+service-account*.json
+output/
+node_modules/
